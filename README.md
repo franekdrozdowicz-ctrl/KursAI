@@ -1,0 +1,2 @@
+# KursAI
+kurs AI GP
